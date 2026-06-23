@@ -13,6 +13,7 @@ class KaryawanKontrak extends Karyawan {
     }
 
     // Polimorfisme: Gaji dihitung normal sesuai hari kerja
+    // Polimorfisme (Overriding)
     public function hitungGajiBersih() {
         return $this->hariKerjaMasuk * $this->gajiDasarPerHari;
     }

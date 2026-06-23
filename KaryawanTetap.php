@@ -12,7 +12,8 @@ class KaryawanTetap extends Karyawan {
         $this->opsiSahamId = $opsiSahamId;
     }
 
-    // Polimorfisme: Gaji hari kerja + Tunjangan Kesehatan
+   
+    // Polimorfisme (Overriding)
     public function hitungGajiBersih() {
         return ($this->hariKerjaMasuk * $this->gajiDasarPerHari) + $this->tunjanganKesehatan;
     }

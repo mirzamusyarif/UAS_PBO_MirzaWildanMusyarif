@@ -13,8 +13,9 @@ class KaryawanMagang extends Karyawan {
     }
 
     // Polimorfisme: Gaji hari kerja + Uang Saku Bulanan
+    // Polimorfisme (Overriding)
     public function hitungGajiBersih() {
-        return ($this->hariKerjaMasuk * $this->gajiDasarPerHari) + $this->uangSakuBulanan;
+        return ($this->hariKerjaMasuk * $this->gajiDasarPerHari) * 0.80;
     }
 
     // Polimorfisme: Menampilkan info spesifik
